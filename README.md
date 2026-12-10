@@ -1,3 +1,3 @@
-# Who Runs the World? V1
+Run the World V2
 
-Upload all files to the root of a public GitHub repository. Enable Pages from main / (root). Open the published HTTPS URL in Safari and use Share > Add to Home Screen. Progress is stored locally in the browser; export backups in Settings. Offline support requires an initial successful online visit. Routes and illustrations are provisional schematic designs. Browser/device testing is still needed.
+Upload all files to the existing GitHub Pages repository root. Keep the same URL to preserve local storage. Maps are scenic illustrations with schematic virtual routes, not navigation maps. Stamps use regional artwork crops.
